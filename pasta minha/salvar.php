@@ -16,4 +16,4 @@ $sql = "INSERT INTO usuarios (nome, email, senha) VALUES (?,?,?)";
 
 $stmt = $pdo->prepare($sql);
 $stmt->execute([$nome, $email, $senha]);
-
+header("Location: home.php");

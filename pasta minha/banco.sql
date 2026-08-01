@@ -1,7 +1,7 @@
 CREATE DATABASE sistema;
 USE sistema;
 
-CREATE TABLE Usuarios(
+CREATE TABLE usuarios(
     id INT PRIMARY KEY AUTO_INCREMENT NOT NULL,
     nome VARCHAR(90),
     email VARCHAR(120),
